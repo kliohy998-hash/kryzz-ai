@@ -111,7 +111,7 @@ object Routes {
     /** Crew (C9): personal bots, and one bot's page. */
     const val CREW = "crew"
     const val BOT = "crew/{botId}"
-    /** The Inkwell (C10): everything Kryzz has made. Opens from Home's button and the ink strip. */
+    /** The Inkwell (C10): everything Aris has made. Opens from Home's button and the ink strip. */
     const val INKWELL = "inkwell"
     const val BOOT = "boot"
     const val ONBOARDING = "onboarding"

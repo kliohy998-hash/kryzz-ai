@@ -9,7 +9,7 @@ class InkMotionTest {
     @Test fun wipeStartsAtTheFirstCharacterThatChanged() {
         assertThat(InkMotion.firstChange("TALK THINKING", "TALK READING 3 OF 5")).isEqualTo(5 * DotFont5x7.CELL_COLS)
         assertThat(InkMotion.firstChange("RUN STEP 3 OF 5", "RUN STEP 4 OF 5")).isEqualTo(9 * DotFont5x7.CELL_COLS)
-        assertThat(InkMotion.firstChange("", "KRYZZ READY")).isEqualTo(0)
+        assertThat(InkMotion.firstChange("", "ARIS READY")).isEqualTo(0)
     }
 
     @Test fun wipeRunsToTheEndOfTheLongerLine() {

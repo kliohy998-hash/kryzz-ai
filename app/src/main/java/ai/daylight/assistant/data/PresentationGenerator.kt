@@ -365,12 +365,12 @@ object PresentationGenerator {
         "<cp:coreProperties xmlns:cp=\"http://schemas.openxmlformats.org/package/2006/metadata/core-properties\" " +
         "xmlns:dc=\"http://purl.org/dc/elements/1.1/\" xmlns:dcterms=\"http://purl.org/dc/terms/\" " +
         "xmlns:dcmitype=\"http://purl.org/dc/dcmitype/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\">" +
-        "<dc:title>${xml(title.take(200))}</dc:title><dc:creator>Kryzz AI</dc:creator></cp:coreProperties>"
+        "<dc:title>${xml(title.take(200))}</dc:title><dc:creator>Aris AI</dc:creator></cp:coreProperties>"
 
     private fun app(slides: Int): String = HEADER +
         "<Properties xmlns=\"http://schemas.openxmlformats.org/officeDocument/2006/extended-properties\" " +
         "xmlns:vt=\"http://schemas.openxmlformats.org/officeDocument/2006/docPropsVTypes\">" +
-        "<Application>Kryzz AI</Application><Slides>$slides</Slides></Properties>"
+        "<Application>Aris AI</Application><Slides>$slides</Slides></Properties>"
 
     private fun presentationXml(slides: Int): String = buildString {
         append(HEADER).append("<p:presentation $NS saveSubsetFonts=\"1\">")
@@ -428,17 +428,17 @@ object PresentationGenerator {
         placeholderShape(3, "Content Placeholder 2", "<p:ph idx=\"1\"/>", SlideDeck.MARGIN_X, SlideDeck.BODY_Y, SlideDeck.CONTENT_W, SlideDeck.BODY_H, "t", "Click to add text") +
         "</p:spTree></p:cSld><p:clrMapOvr><a:masterClrMapping/></p:clrMapOvr></p:sldLayout>"
 
-    private val THEME = HEADER + "<a:theme xmlns:a=\"$A_NS\" name=\"Kryzz\"><a:themeElements>" +
-        "<a:clrScheme name=\"Kryzz\">" +
+    private val THEME = HEADER + "<a:theme xmlns:a=\"$A_NS\" name=\"Aris\"><a:themeElements>" +
+        "<a:clrScheme name=\"Aris\">" +
         "<a:dk1><a:srgbClr val=\"$INK\"/></a:dk1><a:lt1><a:srgbClr val=\"FFFFFF\"/></a:lt1>" +
         "<a:dk2><a:srgbClr val=\"111111\"/></a:dk2><a:lt2><a:srgbClr val=\"F2F2F2\"/></a:lt2>" +
         "<a:accent1><a:srgbClr val=\"$ACCENT\"/></a:accent1><a:accent2><a:srgbClr val=\"1A1A1A\"/></a:accent2>" +
         "<a:accent3><a:srgbClr val=\"8A8A8A\"/></a:accent3><a:accent4><a:srgbClr val=\"D71921\"/></a:accent4>" +
         "<a:accent5><a:srgbClr val=\"0B57D0\"/></a:accent5><a:accent6><a:srgbClr val=\"1E8E3E\"/></a:accent6>" +
         "<a:hlink><a:srgbClr val=\"$LINK\"/></a:hlink><a:folHlink><a:srgbClr val=\"6B4FBB\"/></a:folHlink></a:clrScheme>" +
-        "<a:fontScheme name=\"Kryzz\"><a:majorFont><a:latin typeface=\"$FONT\"/><a:ea typeface=\"\"/><a:cs typeface=\"\"/></a:majorFont>" +
+        "<a:fontScheme name=\"Aris\"><a:majorFont><a:latin typeface=\"$FONT\"/><a:ea typeface=\"\"/><a:cs typeface=\"\"/></a:majorFont>" +
         "<a:minorFont><a:latin typeface=\"$FONT\"/><a:ea typeface=\"\"/><a:cs typeface=\"\"/></a:minorFont></a:fontScheme>" +
-        "<a:fmtScheme name=\"Kryzz\"><a:fillStyleLst>" +
+        "<a:fmtScheme name=\"Aris\"><a:fillStyleLst>" +
         "<a:solidFill><a:schemeClr val=\"phClr\"/></a:solidFill>" +
         "<a:solidFill><a:schemeClr val=\"phClr\"><a:tint val=\"50000\"/></a:schemeClr></a:solidFill>" +
         "<a:solidFill><a:schemeClr val=\"phClr\"><a:shade val=\"80000\"/></a:schemeClr></a:solidFill>" +

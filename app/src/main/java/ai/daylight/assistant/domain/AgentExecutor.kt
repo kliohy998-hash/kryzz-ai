@@ -2456,7 +2456,7 @@ class AgentExecutor(
     private fun scheduleTaskTool() = ToolDefinition(
         function = FunctionDefinition(
             name = "schedule_task",
-            description = "Create a daily or weekly local reminder. The prompt is what Kryzz should do when it fires. Confirm the time with get_current_time first.",
+            description = "Create a daily or weekly local reminder. The prompt is what Aris should do when it fires. Confirm the time with get_current_time first.",
             parameters = buildJsonObject {
                 put("type", "object")
                 putJsonObject("properties") {
@@ -2938,13 +2938,13 @@ class AgentExecutor(
             "with SUMMARY, DTSTART and DTEND in UTC (YYYYMMDDTHHMMSSZ) or local (YYYYMMDDTHHMMSS), plus a DESCRIPTION when useful."
         private const val PRESENTATION_FORMAT_GUIDE = "Slides (.pptx): start each slide with a ## heading, or separate slides with " +
             "a line ---; a single # heading first, with an optional one-line subtitle, becomes the cover. Use 3-6 short - bullets " +
-            "per slide (two spaces before a sub-bullet), **bold** and small | tables |. Kryzz sizes the text and continues a long slide."
+            "per slide (two spaces before a sub-bullet), **bold** and small | tables |. Aris sizes the text and continues a long slide."
         private const val ARTIFACT_FORMAT_GUIDE = "Documents and PDFs: $DOCUMENT_FORMAT_GUIDE Spreadsheets: $SPREADSHEET_FORMAT_GUIDE " +
             "$PRESENTATION_FORMAT_GUIDE $CALENDAR_FORMAT_GUIDE"
 
         /** v5.13.7: create_artifact for Talk and Auto (file name decides the format). */
         private const val FILE_TOOL_DESCRIPTION = "Create a real file on this phone that the user can open, save or share. " +
-            "Any file type works: the extension in file_name picks the format. Kryzz converts Markdown into .pdf, .docx " +
+            "Any file type works: the extension in file_name picks the format. Aris converts Markdown into .pdf, .docx " +
             "(Word) and .pptx (PowerPoint), CSV into .xlsx (Excel), SQL into .sqlite, iCalendar text into an .ics event, " +
             "and the files list into a .zip. Every other extension is saved exactly as written: .txt .md .html .css .js " +
             ".ts .json .csv .xml .yaml .svg .py .kt .java .c .sh .sql .tex .rtf .vcf .gpx and any other text or code. " +
@@ -3000,7 +3000,7 @@ class VoiceAudioTurn(val file: File, val userMessageId: String, val onHeard: sus
 
 /** What a direct-hearing voice turn produced. [heard] is null when the model never said what it heard. */
 data class VoiceAudioReply(val heard: String?, val answer: String?) {
-    /** The clip held no speech for Kryzz: nothing was saved and nothing should be spoken. */
+    /** The clip held no speech for Aris: nothing was saved and nothing should be spoken. */
     val noSpeech: Boolean get() = heard != null && heard.isBlank() && answer == null
 }
 

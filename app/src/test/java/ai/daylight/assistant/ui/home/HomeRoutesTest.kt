@@ -33,9 +33,9 @@ class HomeRoutesTest {
     }
 
     @Test fun stripLines() {
-        assertThat(defaultInkLine(Routes.HOME)).isEqualTo(InkLine("KRYZZ READY"))
+        assertThat(defaultInkLine(Routes.HOME)).isEqualTo(InkLine("ARIS READY"))
         assertThat(defaultInkLine(Routes.LINK)).isEqualTo(InkLine("LINK NOT CONNECTED"))
-        assertThat(InkLines.home(0)).isEqualTo(InkLine("KRYZZ READY"))
+        assertThat(InkLines.home(0)).isEqualTo(InkLine("ARIS READY"))
         assertThat(InkLines.home(1)).isEqualTo(InkLine("1 ARM WORKING", live = true))
         assertThat(InkLines.home(2)).isEqualTo(InkLine("2 ARMS WORKING", live = true))
         // Every line fits the 5x7 font unchanged.

@@ -14,6 +14,7 @@ android {
         applicationId = "ai.daylight.assistant"
         minSdk = 28
         targetSdk = 35
+        ndk { abiFilters += listOf("arm64-v8a") }
 // Kryzz AI 5.11.0 - Agent Auto rework, phase 4: generated files look professional (one
 //      Markdown block model renders DOCX with heading styles, real lists, bordered tables,
 //      code and links; XLSX gets typed numbers, percentages, booleans and formulas, column
@@ -21,8 +22,8 @@ android {
 //      PDF renders through PdfDocument with system fonts for full Unicode, with the old
 //      writer as fallback), a work log under each agent answer built from the stored tool
 //      rows, and live activity chips that show the query, page or place of each call
-        versionCode = 110
-        versionName = "5.13.10"
+        versionCode = 111
+        versionName = "5.13.11-aris.1"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables.useSupportLibrary = true

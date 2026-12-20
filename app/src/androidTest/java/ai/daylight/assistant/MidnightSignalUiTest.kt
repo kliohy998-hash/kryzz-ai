@@ -306,7 +306,7 @@ class MidnightSignalUiTest {
         }
 
         compose.onNodeWithText("Version", substring = true, ignoreCase = true).assertIsDisplayed()
-        compose.onNodeWithText("Created and coded by Kryzz").assertIsDisplayed()
+        compose.onNodeWithText("Based on Kryzz AI by Kristofers Kemers").assertIsDisplayed()
         compose.onNodeWithContentDescription("Back").assertTouchTarget()
         compose.onNodeWithTag("about_licences").performScrollTo().assertTouchTarget().performClick()
         compose.onNodeWithText("FONT LICENCES").assertIsDisplayed()

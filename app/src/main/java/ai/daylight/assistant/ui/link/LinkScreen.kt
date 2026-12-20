@@ -55,7 +55,7 @@ internal data class LinkStep(@DrawableRes val icon: Int, val title: String, val 
 internal val LINK_FLOW = listOf(
     LinkStep(R.drawable.ic_kz_capture_dot, "Capture", "Key press saves a screenshot, photo or voice note on the phone", "Phone"),
     LinkStep(R.drawable.ic_kz_folder_dot, "Essential Space", "Captures are kept and organised there", "Nothing app"),
-    LinkStep(R.drawable.ic_kz_ink_dot, "Kryzz ink", "Summarise it, turn it into a task, or hand it to a bot", "Kryzz")
+    LinkStep(R.drawable.ic_kz_ink_dot, "Aris ink", "Summarise it, turn it into a task, or hand it to a bot", "Aris")
 )
 
 /**
@@ -86,13 +86,13 @@ fun LinkScreen() {
         }
         Spacer(Modifier.height(8.dp))
         Text(
-            "A bridge from Essential Space into Kryzz",
+            "A bridge from Essential Space into Aris",
             style = DotType.Headline.copy(fontSize = 26.sp, lineHeight = 31.sp, letterSpacing = (-0.02).em),
             color = c.textPrimary
         )
         Spacer(Modifier.height(12.dp))
         Text(
-            "The idea: what you capture with the Essential Key lands in Kryzz as ink you can act on. None of this is connected today.",
+            "The idea: what you capture with the Essential Key lands in Aris as ink you can act on. None of this is connected today.",
             style = DotType.Body,
             color = c.textSecondary
         )

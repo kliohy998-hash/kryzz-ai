@@ -126,7 +126,7 @@ class MainActivity : FragmentActivity() {
         if (method == UnlockMethod.NONE) return
         lockMessage = null
         val info = BiometricPrompt.PromptInfo.Builder()
-            .setTitle("Unlock Kryzz AI")
+            .setTitle("Unlock Aris")
             .setSubtitle("Your local conversations stay private")
         if (method == UnlockMethod.BIOMETRIC) {
             info.setAllowedAuthenticators(BiometricManager.Authenticators.BIOMETRIC_WEAK)

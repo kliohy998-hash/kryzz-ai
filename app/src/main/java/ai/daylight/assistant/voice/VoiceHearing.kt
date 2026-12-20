@@ -46,7 +46,7 @@ object VoiceHearing {
         /** True once the tag has closed, or once it is clear there will be none. */
         val settled: Boolean,
     ) {
-        /** The model heard nothing meant for Kryzz. */
+        /** The model heard nothing meant for Aris. */
         val noSpeech: Boolean get() = settled && heard != null && heard.isBlank()
     }
 

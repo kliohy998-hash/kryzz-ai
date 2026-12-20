@@ -135,7 +135,7 @@ fun SkillsToolsScreen(
                     TuneRow(
                         R.drawable.ic_kz_plus,
                         "Create your first skill",
-                        detail = "Open Skill maker, describe a repeatable workflow, and Kryzz saves it here.",
+                        detail = "Open Skill maker, describe a repeatable workflow, and Aris saves it here.",
                         onClick = { onStart(AgentCapability.SKILL_MAKER) }
                     )
                 }

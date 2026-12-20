@@ -235,11 +235,11 @@ fun TuneScreen(
             R.drawable.kz_led_backup, "Backup", state.backupNotice ?: "Export or import your chats",
             onClick = { showBackup = true }
         )
-        TuneRow(R.drawable.kz_led_tour, "Tour", "How Kryzz works, and where to get keys", onClick = actions.onTour)
+        TuneRow(R.drawable.kz_led_tour, "Tour", "How Aris works, and where to get keys", onClick = actions.onTour)
         TuneRow(R.drawable.kz_led_about, "About", "Version ${BuildConfig.VERSION_NAME}", onClick = { onOpen(Routes.ABOUT) })
         Spacer(Modifier.height(28.dp))
         TuneCaption(
-            "Kryzz AI ${BuildConfig.VERSION_NAME}, created and coded by Kryzz",
+            "Aris ${BuildConfig.VERSION_NAME}, based on Kryzz AI by Kristofers Kemers",
             Modifier.fillMaxWidth()
         )
     }

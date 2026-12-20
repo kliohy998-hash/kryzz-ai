@@ -100,7 +100,7 @@ class ChatUiTest {
         // must not steal input from code blocks and source rows.
         assertTrue(backRequests == 0)
         compose.onNodeWithContentDescription("Talk. Open chat library").assertIsDisplayed()
-        compose.onNodeWithContentDescription("Give Kryzz a task").assertDoesNotExist()
+        compose.onNodeWithContentDescription("Give Aris a task").assertDoesNotExist()
     }
 
     @Test fun chatConversationDoesNotRequestAgentOnSwipe() {
@@ -148,7 +148,7 @@ class ChatUiTest {
         compose.onNodeWithText("MODE").assertIsDisplayed()
         compose.onNode(hasText("RUN") and hasClickAction()).performClick()
         compose.waitUntil(5_000) {
-            compose.onAllNodes(hasContentDescription("Give Kryzz a task")).fetchSemanticsNodes().isNotEmpty()
+            compose.onAllNodes(hasContentDescription("Give Aris a task")).fetchSemanticsNodes().isNotEmpty()
         }
         compose.onNodeWithContentDescription("Reply").assertDoesNotExist()
         compose.onNodeWithContentDescription("Run. Open chat library").assertIsDisplayed()
@@ -253,7 +253,7 @@ class ChatUiTest {
             compose.onAllNodes(hasContentDescription("Workflow Code. Change")).fetchSemanticsNodes().isNotEmpty()
         }
         compose.onNodeWithContentDescription("Workflow Code. Change").assertIsDisplayed()
-        compose.onNodeWithContentDescription("Give Kryzz a task").assertIsDisplayed()
+        compose.onNodeWithContentDescription("Give Aris a task").assertIsDisplayed()
     }
 
     @Test fun tuneExposesAppearance() {

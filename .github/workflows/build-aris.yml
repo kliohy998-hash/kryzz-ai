@@ -1,0 +1,53 @@
+name: Build Aris (arm64-v8a release)
+
+on:
+  push:
+    branches: [aris]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: gradle
+      - name: Set up Android SDK 35
+        uses: android-actions/setup-android@v3
+        with:
+          packages: 'platform-tools platforms;android-35 build-tools;35.0.0'
+      - name: Create ephemeral CI signing key (discarded after this run)
+        run: |
+          PW="$(openssl rand -hex 24)"
+          keytool -genkeypair -v \
+            -keystore "$RUNNER_TEMP/aris.keystore" \
+            -storepass "$PW" -keypass "$PW" \
+            -alias aris -keyalg RSA -keysize 2048 -validity 10000 \
+            -dname "CN=Aris, O=Aris, C=BR"
+          echo "KRYZZ_KEYSTORE=$RUNNER_TEMP/aris.keystore" >> "$GITHUB_ENV"
+          echo "KRYZZ_STORE_PASSWORD=$PW" >> "$GITHUB_ENV"
+          echo "KRYZZ_KEY_ALIAS=aris" >> "$GITHUB_ENV"
+          echo "KRYZZ_KEY_PASSWORD=$PW" >> "$GITHUB_ENV"
+      - name: Build release APK (arm64-v8a only, via abiFilters in app/build.gradle.kts)
+        run: ./gradlew assembleRelease --stacktrace --no-daemon
+      - name: Stage APK with a clear name
+        run: |
+          mkdir -p dist
+          cp app/build/outputs/apk/release/app-release.apk "dist/Aris-Kryzz-5.13.11-aris.1-arm64v8a.apk"
+          ls -lh dist
+          sha256sum dist/*.apk
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: Aris-Kryzz-5.13.11-aris.1-arm64v8a
+          path: dist/*.apk
+          if-no-files-found: error
+          retention-days: 30

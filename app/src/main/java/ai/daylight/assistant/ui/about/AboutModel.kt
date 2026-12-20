@@ -11,7 +11,7 @@ object AboutModel {
     /** The mono line under the name: "VERSION 5.12.12 (97)". */
     fun versionLine(name: String, code: Int): String = "Version $name ($code)"
 
-    const val MADE_BY = "Created and coded by Kryzz"
+    const val MADE_BY = "Based on Kryzz AI by Kristofers Kemers"
 
     val madeWith = listOf(
         AboutFact(R.drawable.ic_kz_user, MADE_BY),

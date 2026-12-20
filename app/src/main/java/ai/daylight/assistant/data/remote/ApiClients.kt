@@ -278,7 +278,7 @@ class OpenRouterClient(private val http: OkHttpClient, private val json: Json) :
         httpRequest = Request.Builder().url("https://openrouter.ai/api/v1/chat/completions")
             .header("Authorization", "Bearer ${key.trim()}")
             .header("Content-Type", "application/json")
-            .header("X-OpenRouter-Title", "Kryzz AI")
+            .header("X-OpenRouter-Title", "Aris")
             .post(json.encodeToString(request).toRequestBody(JSON_MEDIA)).build(),
         errorFor = { parseOpenAiError(json, it) }
     )

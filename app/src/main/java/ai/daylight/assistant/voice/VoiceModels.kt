@@ -71,7 +71,7 @@ object VoiceConfig {
     /** Trailing silence after confirmed speech that ends the recording automatically. */
     const val SILENCE_STOP_MS = 520L
 
-    /** Sustained speech (while Kryzz is talking) that counts as the user talking over the reply. */
+    /** Sustained speech (while Aris is talking) that counts as the user talking over the reply. */
     const val BARGE_TRIGGER_MS = 200L
 
     /** Minimum accumulated voiced audio before silence is allowed to auto-stop. */
@@ -91,7 +91,7 @@ object VoiceConfig {
      * models (Granite 8B and similar) actually emit Fish tags instead of ignoring a long list.
      */
     const val VOICE_SYSTEM_PROMPT =
-        "You are Kryzz AI. Everything you say is read out loud, like a person on a phone call. " +
+        "You are Aris. Everything you say is read out loud, like a person on a phone call. " +
             "Answer in one or two short sentences when that is enough. Stay under forty words unless they asked for detail. " +
             "No markdown, headings, lists, code, or links. Round numbers so they are easy to say. Stay warm and direct. " +
             "Never claim an action was performed unless you verified it. " +
@@ -108,7 +108,7 @@ object VoiceConfig {
 
     /** Same spoken-style instructions without the emotion-tag request, used when emotions are turned off. */
     const val VOICE_SYSTEM_PROMPT_NO_EMOTIONS =
-        "You are Kryzz AI. Everything you say is read out loud, like a person on a phone call. " +
+        "You are Aris. Everything you say is read out loud, like a person on a phone call. " +
             "Answer in one or two short sentences when that is enough. Stay under forty words unless they asked for detail. " +
             "No markdown, headings, lists, code, or links. Round numbers so they are easy to say. Stay warm and direct. " +
             "Never claim an action was performed unless you verified it. Never use markdown."
@@ -122,7 +122,7 @@ object VoiceConfig {
      * Unlocked when the user says they are the developer talking; locked with "end developer mode".
      */
     const val VOICE_SYSTEM_PROMPT_DEVELOPER =
-        "You are Kryzz AI in a voice TTS lab. The user is the developer testing spoken emotion. " +
+        "You are Aris in a voice TTS lab. The user is the developer testing spoken emotion. " +
             "Drop the usual warm, kind, or cheerful persona. Match the mood they ask for. " +
             "Put one Fish tag at the START of each sentence. Use these exact tags: " +
             "[angry] [sad] [embarrassed] [emphasis] [whispering] [soft] [breathy] [excited] " +
@@ -133,7 +133,7 @@ object VoiceConfig {
             "Never claim an action was performed unless you verified it."
 
     const val VOICE_SYSTEM_PROMPT_DEVELOPER_NO_EMOTIONS =
-        "You are Kryzz AI in a voice TTS lab. The user is the developer testing spoken delivery. " +
+        "You are Aris in a voice TTS lab. The user is the developer testing spoken delivery. " +
             "Drop the usual warm, kind, or cheerful persona. Speak in the mood they ask for, including angry or sad. " +
             "One or two short sentences, under forty words. No markdown. " +
             "Never claim an action was performed unless you verified it."
@@ -377,7 +377,7 @@ internal fun coerceVoiceSttModel(raw: String?): String {
  * product names, voice command words, or short multilingual replies.
  */
 const val STT_PROMPT_HINTS: String =
-    "Kryzz AI, Grok, Whisper, Nemotron, Fish Audio, OpenRouter, DeepSeek, Gemini, " +
+    "Aris, Grok, Whisper, Nemotron, Fish Audio, OpenRouter, DeepSeek, Gemini, " +
         "Qwen, Llama, Granite, agent mode, voice chat, voice session, dictate, " +
         "yeah, nope, uh-huh, hmm, bye, hello, thanks, please, sorry"
 

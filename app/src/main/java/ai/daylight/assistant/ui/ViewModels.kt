@@ -118,7 +118,7 @@ private data class ChatDraftSnapshot(
 
 /** v2.1: how one voice turn came out before anything is spoken. */
 private sealed interface VoiceTurnOutcome {
-    /** The clip held no speech for Kryzz (direct hearing said so): listen again quietly. */
+    /** The clip held no speech for Aris (direct hearing said so): listen again quietly. */
     data object NoSpeech : VoiceTurnOutcome
 
     /** The transcriber heard nothing it could write down. */
@@ -2056,7 +2056,7 @@ class SettingsViewModel(private val container: AppContainer) : ViewModel() {
                 val clip = container.newVoiceFile()
                 runCatching {
                     container.synthesizeVoice(
-                        text = "Hello! This is Kryzz speaking.",
+                        text = "Hello! This is Aris speaking.",
                         destination = clip,
                         speed = current.fishSpeed.toDouble(),
                         provider = provider,
@@ -2086,7 +2086,7 @@ class SettingsViewModel(private val container: AppContainer) : ViewModel() {
                 val clip = container.newVoiceFile()
                 runCatching {
                     container.synthesizeVoice(
-                        text = "Hello! This is Kryzz speaking.",
+                        text = "Hello! This is Aris speaking.",
                         destination = clip,
                         speed = current.fishSpeed.toDouble(),
                         provider = provider,

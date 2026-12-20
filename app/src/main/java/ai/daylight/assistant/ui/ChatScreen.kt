@@ -598,7 +598,7 @@ fun requestVoice() {
                             onRemoveAttachment = vm::removeAttachment,
                             onFocusChanged = onComposerFocusChanged,
                             focusRequester = replyFocus,
-                            idlePlaceholder = if (messages.isEmpty()) "Give Kryzz a task" else "Follow up",
+                            idlePlaceholder = if (messages.isEmpty()) "Give Aris a task" else "Follow up",
                             optionsLabel = "Run options",
                             transcribing = dictationTranscribing,
                             onHoldStart = ::holdToTalkStart,
@@ -910,7 +910,7 @@ private fun CodeBlock(language: String, content: String) {
                 IconButton(
                     onClick = {
                         (context.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager)
-                            .setPrimaryClip(ClipData.newPlainText("Kryzz AI code", content))
+                            .setPrimaryClip(ClipData.newPlainText("Aris code", content))
                     },
                     modifier = Modifier.size(48.dp)
                 ) {

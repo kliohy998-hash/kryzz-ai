@@ -42,8 +42,8 @@ class RunHeaderTest {
     }
 
     @Test fun runsReplyLineHasItsOwnIdleWords() {
-        assertThat(replyPlaceholder(generating = false, editing = false, dictating = false, idle = "Give Kryzz a task"))
-            .isEqualTo("Give Kryzz a task")
+        assertThat(replyPlaceholder(generating = false, editing = false, dictating = false, idle = "Give Aris a task"))
+            .isEqualTo("Give Aris a task")
         assertThat(replyPlaceholder(generating = false, editing = true, dictating = false, idle = "Follow up"))
             .isEqualTo("Edit and resend")
         assertThat(replyPlaceholder(generating = false, editing = false, dictating = false)).isEqualTo("Reply")

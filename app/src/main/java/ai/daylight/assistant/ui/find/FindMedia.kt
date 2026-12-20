@@ -87,13 +87,13 @@ internal object FindMedia {
         files.drop(KEEP_FILES).forEach { it.delete() }
     }
 
-    /** Copies the file into Pictures/Kryzz through MediaStore, with the credit as its description. */
+    /** Copies the file into Pictures/Aris through MediaStore, with the credit as its description. */
     fun saveToGallery(context: Context, file: FindFile, credit: String): Boolean {
         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.Q) return false
         val values = ContentValues().apply {
             put(MediaStore.MediaColumns.DISPLAY_NAME, file.displayName)
             put(MediaStore.MediaColumns.MIME_TYPE, file.mime)
-            put(MediaStore.MediaColumns.RELATIVE_PATH, Environment.DIRECTORY_PICTURES + "/Kryzz")
+            put(MediaStore.MediaColumns.RELATIVE_PATH, Environment.DIRECTORY_PICTURES + "/Aris")
             put(MediaStore.Images.ImageColumns.DESCRIPTION, credit)
             put(MediaStore.MediaColumns.IS_PENDING, 1)
         }

@@ -69,7 +69,7 @@ fun LockScreen(
                 "LOCKED",
                 Modifier.clearAndSetSemantics {
                     heading()
-                    contentDescription = "Kryzz AI is locked"
+                    contentDescription = "Aris is locked"
                 },
                 style = DotType.DotDisplay,
                 color = c.textPrimary

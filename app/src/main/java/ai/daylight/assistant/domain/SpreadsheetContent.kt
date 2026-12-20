@@ -12,7 +12,7 @@ import java.math.BigDecimal
  */
 object SpreadsheetContent {
 
-    const val DEFAULT_SHEET_NAME = "Kryzz AI"
+    const val DEFAULT_SHEET_NAME = "Aris"
     const val MAX_SHEETS = 32
 
     data class Sheet(val name: String, val rows: List<List<String>>)

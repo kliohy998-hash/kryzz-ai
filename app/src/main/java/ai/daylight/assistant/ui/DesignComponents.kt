@@ -127,7 +127,7 @@ internal object LaunchIntroSpec {
 }
 
 /**
- * Launch intro (phase D): "KRYZZ" in 5x7 dot text that powers on with a random dot reveal
+ * Launch intro (phase D): "ARIS" in 5x7 dot text that powers on with a random dot reveal
  * and the kit's flicker, then hands over. With motion off it hands over at once.
  */
 @Composable
@@ -149,13 +149,13 @@ fun KryzzLaunchIntro(onFinished: () -> Unit) {
             modifier = Modifier.padding(28.dp).flickerIn()
         ) {
             DotMatrixText(
-                "KRYZZ",
+                "ARIS",
                 pitch = 9.dp,
                 on = c.textPrimary,
                 off = c.dotOff,
                 reveal = DotReveal.Random,
                 durationMs = LaunchIntroSpec.REVEAL_MS,
-                contentDescription = "Kryzz AI"
+                contentDescription = "Aris"
             )
             Text(
                 text = "PRIVATE  /  LOCAL-FIRST",

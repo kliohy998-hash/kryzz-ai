@@ -522,14 +522,14 @@ internal fun Modifier.talkLongPress(label: String, enabled: Boolean = true, onLo
 
 internal fun copyText(context: Context, text: String) {
     (context.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager)
-        .setPrimaryClip(ClipData.newPlainText("Kryzz AI message", text))
+        .setPrimaryClip(ClipData.newPlainText("Aris message", text))
 }
 
 internal fun shareText(context: Context, text: String) {
     val share = Intent(Intent.ACTION_SEND).apply {
         type = "text/plain"
-        putExtra(Intent.EXTRA_SUBJECT, "Kryzz AI")
+        putExtra(Intent.EXTRA_SUBJECT, "Aris")
         putExtra(Intent.EXTRA_TEXT, text)
     }
-    runCatching { context.startActivity(Intent.createChooser(share, "Share Kryzz response")) }
+    runCatching { context.startActivity(Intent.createChooser(share, "Share Aris response")) }
 }

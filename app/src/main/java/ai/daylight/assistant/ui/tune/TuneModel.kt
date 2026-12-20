@@ -127,7 +127,7 @@ object TuneModel {
     }
 
     fun lockCaption(available: Boolean): String =
-        if (available) "Fingerprint or face when Kryzz reopens" else "No fingerprint or face set up on this phone"
+        if (available) "Fingerprint or face when Aris reopens" else "No fingerprint or face set up on this phone"
 
     fun personaCaption(presetId: String): String =
         if (presetId == "custom") "Your own instructions"

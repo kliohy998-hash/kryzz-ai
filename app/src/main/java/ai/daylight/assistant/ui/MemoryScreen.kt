@@ -356,7 +356,7 @@ private fun MemoryFormDialog(
                     content = it
                     saveError = null
                 },
-                label = "What should Kryzz remember?",
+                label = "What should Aris remember?",
                 placeholder = "For example: I prefer concise answers",
                 singleLine = false,
                 minLines = 3,
@@ -427,7 +427,7 @@ private fun MemoryEngine.Category.label(): String = when (this) {
 
 private fun MemoryEngine.Category.description(): String = when (this) {
     MemoryEngine.Category.USER -> "Identity, background, location, or other facts about you."
-    MemoryEngine.Category.PREFERENCE -> "Things you like, dislike, or want Kryzz to do consistently."
+    MemoryEngine.Category.PREFERENCE -> "Things you like, dislike, or want Aris to do consistently."
     MemoryEngine.Category.GOAL -> "An outcome you are actively working toward."
     MemoryEngine.Category.PROJECT -> "Ongoing work, study, or a longer-running task."
     MemoryEngine.Category.OTHER -> "A durable detail that does not fit the other categories."

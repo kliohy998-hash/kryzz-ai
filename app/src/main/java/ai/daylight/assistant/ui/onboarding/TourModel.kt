@@ -13,7 +13,7 @@ object KeyLinks {
     fun display(url: String): String = url.removePrefix("https://").removePrefix("http://").trimEnd('/')
 }
 
-/** One key the tour points to: who, what it unlocks, whether Kryzz needs it, and where to get it. */
+/** One key the tour points to: who, what it unlocks, whether Aris needs it, and where to get it. */
 data class TourKey(val name: String, val purpose: String, val required: Boolean, val url: String)
 
 /**
@@ -54,7 +54,7 @@ enum class TourPage(@DrawableRes val icon: Int, val title: String, val body: Str
     KEYS(
         R.drawable.kz_led_api_keys,
         "YOUR KEYS",
-        "Kryzz runs on your own keys. Get them here, then paste them in Tune > Keys."
+        "Aris runs on your own keys. Get them here, then paste them in Tune > Keys."
     );
 
     companion object {

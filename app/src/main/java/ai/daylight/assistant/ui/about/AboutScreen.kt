@@ -59,16 +59,16 @@ fun AboutScreen(onBack: () -> Unit) {
             Modifier.fillMaxWidth().padding(top = 8.dp, bottom = 28.dp),
             verticalAlignment = Alignment.Bottom
         ) {
-            DotSquid(pitch = 4.dp, contentDescription = "Kryzz, the dot squid")
+            DotSquid(pitch = 4.dp, contentDescription = "Aris, the dot squid")
             Spacer(Modifier.width(18.dp))
             Column(Modifier.padding(bottom = 4.dp)) {
                 DotMatrixText(
-                    "KRYZZ AI",
+                    "ARIS",
                     Modifier.semantics { heading() },
                     pitch = 3.4.dp,
                     on = c.textPrimary,
                     off = Color.Transparent,
-                    contentDescription = "Kryzz AI"
+                    contentDescription = "Aris"
                 )
                 Spacer(Modifier.height(10.dp))
                 TuneCaption(AboutModel.versionLine(BuildConfig.VERSION_NAME, BuildConfig.VERSION_CODE))

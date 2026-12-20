@@ -50,14 +50,14 @@ private data class WorkflowSpec(
 )
 
 private val workflowSpecs = listOf(
-    WorkflowSpec(AgentCapability.AUTO, WorkflowGroup.THINK, "Let Kryzz choose the right tools for the task.", R.drawable.ic_kz_agent),
+    WorkflowSpec(AgentCapability.AUTO, WorkflowGroup.THINK, "Let Aris choose the right tools for the task.", R.drawable.ic_kz_agent),
     WorkflowSpec(AgentCapability.DEEP_RESEARCH, WorkflowGroup.THINK, "Investigate several angles and return a sourced synthesis.", R.drawable.ic_kz_search),
     WorkflowSpec(AgentCapability.WIDE_SEARCH, WorkflowGroup.THINK, "Scan broadly, compare sources, and map the landscape.", R.drawable.ic_kz_web),
     WorkflowSpec(AgentCapability.DOCUMENT, WorkflowGroup.CREATE, "Produce a polished document ready to save or share.", R.drawable.ic_kz_file_docx),
     WorkflowSpec(AgentCapability.SPREADSHEET, WorkflowGroup.CREATE, "Build structured tables, formulas, and portable data.", R.drawable.ic_kz_file_xlsx),
     WorkflowSpec(AgentCapability.DATABASE, WorkflowGroup.CREATE, "Design a production-minded SQLite database and queries.", R.drawable.ic_kz_grid),
     WorkflowSpec(AgentCapability.CODE, WorkflowGroup.CREATE, "Create a complete multi-file project packaged as a ZIP.", R.drawable.ic_kz_file_code),
-    WorkflowSpec(AgentCapability.SKILL_MAKER, WorkflowGroup.CREATE, "Turn a repeatable workflow into a local Kryzz skill.", R.drawable.ic_kz_skill),
+    WorkflowSpec(AgentCapability.SKILL_MAKER, WorkflowGroup.CREATE, "Turn a repeatable workflow into a local Aris skill.", R.drawable.ic_kz_skill),
     WorkflowSpec(AgentCapability.IMAGE, WorkflowGroup.MEDIA, "Generate an image with the configured image model.", R.drawable.ic_kz_image),
     WorkflowSpec(AgentCapability.VIDEO, WorkflowGroup.MEDIA, "Generate a video with the configured video model.", R.drawable.ic_kz_video),
     WorkflowSpec(AgentCapability.AUDIO, WorkflowGroup.MEDIA, "Produce original music tracks with OpenRouter's audio models.", R.drawable.ic_kz_voice_wave)
@@ -77,7 +77,7 @@ fun AgentCapabilitySheet(
     DotSheet(onDismiss) {
         Text("Choose a workflow", style = DotType.Headline, color = c.textPrimary)
         Text(
-            "A focused workflow gives Kryzz the right tools and output format.",
+            "A focused workflow gives Aris the right tools and output format.",
             Modifier.padding(top = 4.dp),
             style = DotType.BodySmall,
             color = c.textSecondary

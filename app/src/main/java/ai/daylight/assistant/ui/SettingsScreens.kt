@@ -292,7 +292,7 @@ fun AppearanceSettingsScreen(vm: SettingsViewModel, onBack: () -> Unit) {
             count = stops.size,
             onIndexChange = { scaleIndex = it },
             onFinished = { vm.setFontScale(stops[scaleIndex]) },
-            caption = "Scales text across Kryzz AI and keeps spacing phone-safe.",
+            caption = "Scales text across Aris and keeps spacing phone-safe.",
             mark = R.drawable.kz_led_text_size,
         )
         Spacer(Modifier.height(28.dp))
@@ -664,7 +664,7 @@ fun VoiceSettingsScreen(vm: SettingsViewModel, onBack: () -> Unit) {
 
     TunePage("Voice", onBack, mark = R.drawable.kz_led_voice) {
         DotNotice(
-            "In a chat with nothing typed, the send button becomes a microphone. Tap it, speak, and Kryzz answers out loud; your words and the reply still appear in the chat. The transcriber hears you, the reply model answers, and Fish Audio speaks."
+            "In a chat with nothing typed, the send button becomes a microphone. Tap it, speak, and Aris answers out loud; your words and the reply still appear in the chat. The transcriber hears you, the reply model answers, and Fish Audio speaks."
         )
         Spacer(Modifier.height(28.dp))
 
@@ -793,7 +793,7 @@ fun VoiceSettingsScreen(vm: SettingsViewModel, onBack: () -> Unit) {
             onSelect = { vm.setVoiceSensitivity(VoiceSensitivity.entries[it]) }
         )
         TuneDetail(
-            "${settings.voiceSensitivity.detail}. Kryzz only listens to sounds that have the pitch of a voice, so wind and bumps are left out. Low also needs you a little closer.",
+            "${settings.voiceSensitivity.detail}. Aris only listens to sounds that have the pitch of a voice, so wind and bumps are left out. Low also needs you a little closer.",
             Modifier.padding(top = 8.dp)
         )
         Spacer(Modifier.height(28.dp))
@@ -901,7 +901,7 @@ fun PersonaSettingsScreen(vm: SettingsViewModel, onBack: () -> Unit) {
     val changed = selected != settings.presetId || (selected == "custom" && custom != settings.customPrompt)
 
     TunePage("Persona", onBack, mark = R.drawable.kz_led_persona) {
-        TuneSection("How Kryzz answers")
+        TuneSection("How Aris answers")
         TuneDetail(
             "A preset changes only the system instruction. It never shows your keys or skips a confirmation for outside actions.",
             Modifier.padding(bottom = 10.dp)
@@ -1003,7 +1003,7 @@ fun ToolSettingsScreen(vm: SettingsViewModel, onBack: () -> Unit) {
             count = budgetStops.size,
             onIndexChange = { budgetIndex = it },
             onFinished = { vm.setStepBudget(budgetStops[budgetIndex]) },
-            caption = "Tool rounds one Run turn may take. When they run out, Kryzz answers from what it found."
+            caption = "Tool rounds one Run turn may take. When they run out, Aris answers from what it found."
         )
         Spacer(Modifier.height(28.dp))
 
@@ -1022,7 +1022,7 @@ fun ToolSettingsScreen(vm: SettingsViewModel, onBack: () -> Unit) {
         Spacer(Modifier.height(24.dp))
         TuneRow(
             R.drawable.ic_kz_check, "Review answers before sending",
-            detail = "After research or file work, Kryzz checks its draft against your request and the sources once, and fixes what it finds.",
+            detail = "After research or file work, Aris checks its draft against your request and the sources once, and fixes what it finds.",
             trailing = TuneTrailing.Switch(settings.reviewAnswers, vm::setReviewAnswers)
         )
         HorizontalDivider(thickness = 1.dp, color = c.surfaceRaised)
@@ -1076,7 +1076,7 @@ fun PrivacySettingsScreen(vm: SettingsViewModel, onBack: () -> Unit) {
                     vm.setLocationEnabled(wanted)
                 }
             }),
-            detail = "Coarse location gives Kryzz your region for local questions. Off by default."
+            detail = "Coarse location gives Aris your region for local questions. Off by default."
         )
         Spacer(Modifier.height(28.dp))
 
@@ -1091,7 +1091,7 @@ fun PrivacySettingsScreen(vm: SettingsViewModel, onBack: () -> Unit) {
 
         TuneSection("What providers see")
         TuneParagraph(
-            "Token counts and an estimated cost appear under answers when OpenRouter returns them. To name a new chat, Kryzz sends up to the first 1,500 characters of its first message through OpenRouter to the low-cost Llama 3.2 1B model; if that fails, a local title is used. Your provider's dashboard is the real billing record."
+            "Token counts and an estimated cost appear under answers when OpenRouter returns them. To name a new chat, Aris sends up to the first 1,500 characters of its first message through OpenRouter to the low-cost Llama 3.2 1B model; if that fails, a local title is used. Your provider's dashboard is the real billing record."
         )
         Spacer(Modifier.height(12.dp))
 

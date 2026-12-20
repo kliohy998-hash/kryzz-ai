@@ -156,7 +156,7 @@ internal fun voiceTextSize(length: Int): VoiceTextSize = when {
     else -> VoiceTextSize.SMALL
 }
 
-/** The mic is open while listening and while Kryzz speaks (for barge-in), unless muted. */
+/** The mic is open while listening and while Aris speaks (for barge-in), unless muted. */
 internal fun voiceMicLive(phase: VoicePhase, muted: Boolean): Boolean =
     !muted && (phase == VoicePhase.LISTENING || phase == VoicePhase.SPEAKING)
 

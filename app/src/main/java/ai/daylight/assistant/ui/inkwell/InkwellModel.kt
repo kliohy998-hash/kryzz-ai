@@ -151,7 +151,7 @@ object InkwellModel {
 
     /** The empty state's dot words and sentence for a filter. */
     fun emptyWords(filter: InkFilter): Pair<String, String> = when (filter) {
-        InkFilter.ALL -> "No ink yet" to "Images, clips and files Kryzz makes land here, newest first."
+        InkFilter.ALL -> "No ink yet" to "Images, clips and files Aris makes land here, newest first."
         InkFilter.IMAGES -> "No images" to "Images from Make and Run show up here."
         InkFilter.CLIPS -> "No clips" to "Clips from Make show up here."
         InkFilter.FILES -> "No files" to "Documents, sheets and code from Run show up here."

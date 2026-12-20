@@ -314,7 +314,7 @@ private fun EmptyRun(capability: AgentCapability, onWorkflow: () -> Unit) {
     val c = DotTheme.c
     Column(Modifier.fillMaxWidth().padding(top = 8.dp)) {
         Text(
-            "Give Kryzz a task. It plans the steps, uses its tools and makes the files.",
+            "Give Aris a task. It plans the steps, uses its tools and makes the files.",
             style = DotType.Goal,
             color = c.textTertiary
         )

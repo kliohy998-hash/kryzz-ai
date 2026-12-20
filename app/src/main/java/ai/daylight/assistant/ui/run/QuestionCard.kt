@@ -75,7 +75,7 @@ internal fun QuestionCard(
     ) {
         Row(verticalAlignment = Alignment.CenterVertically) {
             Text(
-                if (answeredWith != null) "ANSWERED" else "KRYZZ ASKS",
+                if (answeredWith != null) "ANSWERED" else "ARIS ASKS",
                 Modifier.weight(1f),
                 style = DotType.Label,
                 color = if (waiting) c.accentText else c.textTertiary

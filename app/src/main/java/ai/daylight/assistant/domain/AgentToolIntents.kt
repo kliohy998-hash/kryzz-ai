@@ -84,12 +84,12 @@ private val formatRequest = Regex("""\b(?:$FILE_VERBS)\b[^.?!\n]{0,60}?\b(?:$FIL
 private val howToQuestion = Regex(
     """^\W*(?:how|what|why|which|where|when|who|is|are|does|do|did|should i|can i|could i)\b""", RegexOption.IGNORE_CASE
 )
-private val addressesKryzz = Regex("""\b(?:you|kryzz)\b""", RegexOption.IGNORE_CASE)
+private val addressesAris = Regex("""\b(?:you|kryzz)\b""", RegexOption.IGNORE_CASE)
 
 internal fun userWantsArtifactCreated(text: String): Boolean {
     if (text.isBlank()) return false
     // "How do I make a PDF?" asks for steps, not a file; "how about you make one" still counts.
-    if (howToQuestion.containsMatchIn(text) && !addressesKryzz.containsMatchIn(text)) return false
+    if (howToQuestion.containsMatchIn(text) && !addressesAris.containsMatchIn(text)) return false
     return matchesAnyWord(text, artifactCreateKeywords) || formatRequest.containsMatchIn(text)
 }
 

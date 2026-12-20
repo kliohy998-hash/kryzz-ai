@@ -16,12 +16,12 @@ enum class OnboardingStep(@DrawableRes val icon: Int, val title: String, val bod
     KEYS(
         R.drawable.ic_kz_key_dot,
         "YOUR KEYS",
-        "Kryzz runs on your own keys. OpenRouter is needed to chat. Parallel and Fish Audio are optional."
+        "Aris runs on your own keys. OpenRouter is needed to chat. Parallel and Fish Audio are optional."
     ),
     MEMORY(
         R.drawable.ic_kz_memory_dot,
         "MEMORY",
-        "Kryzz can remember things you share, on this phone only, so later chats fit you better."
+        "Aris can remember things you share, on this phone only, so later chats fit you better."
     ),
     PRIVACY(
         R.drawable.ic_kz_shield_dot,

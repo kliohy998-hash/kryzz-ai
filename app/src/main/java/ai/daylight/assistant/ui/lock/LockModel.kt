@@ -50,8 +50,8 @@ object LockModel {
 
     fun body(method: UnlockMethod): String = when (method) {
         UnlockMethod.BIOMETRIC -> "Use your fingerprint or face to open your chats and settings."
-        UnlockMethod.BIOMETRIC_OR_SCREEN_LOCK -> "No fingerprint or face is set up, so your screen lock opens Kryzz."
-        UnlockMethod.NONE -> "This phone has no fingerprint, face or screen lock now. Set one up in Android settings to open Kryzz."
+        UnlockMethod.BIOMETRIC_OR_SCREEN_LOCK -> "No fingerprint or face is set up, so your screen lock opens Aris."
+        UnlockMethod.NONE -> "This phone has no fingerprint, face or screen lock now. Set one up in Android settings to open Aris."
     }
 
     fun button(method: UnlockMethod): String =

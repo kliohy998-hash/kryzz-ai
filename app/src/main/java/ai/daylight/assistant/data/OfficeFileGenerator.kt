@@ -474,7 +474,7 @@ object OfficeFileGenerator {
             }
         }
         while (lines.lastOrNull()?.text?.isEmpty() == true) lines.removeAt(lines.lastIndex)
-        return lines.ifEmpty { listOf(PdfLine("Kryzz AI document", 1, 11)) }
+        return lines.ifEmpty { listOf(PdfLine("Aris document", 1, 11)) }
     }
 
     private fun wrapPdfLine(text: String, maxChars: Int): List<String> {

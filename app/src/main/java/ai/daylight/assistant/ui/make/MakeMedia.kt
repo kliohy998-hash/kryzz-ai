@@ -71,7 +71,7 @@ internal object MakeMedia {
             put(MediaStore.MediaColumns.MIME_TYPE, output.mimeType)
             put(
                 MediaStore.MediaColumns.RELATIVE_PATH,
-                (if (video) Environment.DIRECTORY_MOVIES else Environment.DIRECTORY_PICTURES) + "/Kryzz"
+                (if (video) Environment.DIRECTORY_MOVIES else Environment.DIRECTORY_PICTURES) + "/Aris"
             )
             put(MediaStore.MediaColumns.IS_PENDING, 1)
         }

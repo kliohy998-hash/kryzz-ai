@@ -16,7 +16,7 @@ class AboutModelTest {
     }
 
     @Test fun creditsKeepTheMakerAndEveryProvider() {
-        assertThat(AboutModel.madeWith.map { it.title }).contains("Created and coded by Kryzz")
+        assertThat(AboutModel.madeWith.map { it.title }).contains("Based on Kryzz AI by Kristofers Kemers")
         assertThat(AboutModel.poweredBy.map { it.title })
             .containsAtLeast("OpenRouter", "Parallel", "Fish Audio", "Wikimedia Commons")
         assertThat(AboutModel.privacy.map { it.title }).contains("No analytics or telemetry")

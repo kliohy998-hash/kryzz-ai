@@ -595,12 +595,12 @@ class FindWebSession(
         const val NO_CHAT_KEY_SUMMARY = "Showing Parallel search results. Add any chat provider key in Tune → Keys for AI summaries."
 
         private const val TOOL_SYSTEM_PROMPT =
-            "You are Kryzz Find Web. Always call parallel_search first to look up current web results for the user's query. " +
+            "You are Aris Find Web. Always call parallel_search first to look up current web results for the user's query. " +
                 "If excerpts are thin, optionally call fetch_url on 1 or 2 returned URLs. " +
                 "Then write a clear, concise, accurate summary grounded in the sources, citing claims with [1], [2], etc."
 
         private const val SYNTHESIS_SYSTEM_PROMPT =
-            "You are Kryzz Find Web. Synthesize a clear, concise, accurate answer to the user's query using only the provided web sources. " +
+            "You are Aris Find Web. Synthesize a clear, concise, accurate answer to the user's query using only the provided web sources. " +
                 "Cite claims with bracketed source numbers such as [1], [2]. Do not invent facts or URLs."
 
         private fun formatModelLabel(target: CheapModelTarget): String {

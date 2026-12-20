@@ -242,7 +242,7 @@ internal object FileFormats {
         val fileName = cleanFileName(rawName, title, defaultExtension)
         val extension = extensionOf(fileName)
         refusal(extension)?.let { throw IllegalArgumentException(it) }
-        val format = formatFor(extension) ?: throw IllegalArgumentException("Kryzz cannot write .$extension files.")
+        val format = formatFor(extension) ?: throw IllegalArgumentException("Aris cannot write .$extension files.")
         val displayTitle = title?.takeIf(String::isNotBlank) ?: fileName.substringBeforeLast('.').ifBlank { fileName }
         val content = args.text("content").orEmpty()
         if (format == Zip) {
@@ -266,7 +266,7 @@ internal object FileFormats {
             val name = cleanFileName(segments.last(), null)
             val ext = extensionOf(name)
             refusal(ext)?.let { throw IllegalArgumentException("$path: $it") }
-            val format = formatFor(ext) ?: throw IllegalArgumentException("$path: Kryzz cannot write .$ext files.")
+            val format = formatFor(ext) ?: throw IllegalArgumentException("$path: Aris cannot write .$ext files.")
             require(format != Zip) { "$path: a .zip cannot contain another .zip." }
             require('\u0000' !in content) { "$path: binary content is not supported." }
             val cleanPath = (segments.dropLast(1) + name).joinToString("/")

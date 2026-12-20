@@ -87,7 +87,7 @@ object InkLines {
 
     /** Home: "2 ARMS WORKING" while anything runs, otherwise "KRYZZ READY". */
     fun home(busyArms: Int): InkLine = when {
-        busyArms <= 0 -> InkLine("KRYZZ READY")
+        busyArms <= 0 -> InkLine("ARIS READY")
         busyArms == 1 -> InkLine("1 ARM WORKING", live = true)
         else -> InkLine("$busyArms ARMS WORKING", live = true)
     }

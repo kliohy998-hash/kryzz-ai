@@ -22,7 +22,7 @@ object BotPersona {
         return buildString {
             append(base.trimEnd())
             append("\n\n")
-            append("In this conversation you are \"").append(cleanName).append("\", one of the user's personal bots in Kryzz Crew. ")
+            append("In this conversation you are \"").append(cleanName).append("\", one of the user's personal bots in Aris Crew. ")
             if (brief.isNotEmpty()) append("The user describes your job like this: ").append(brief).append(' ')
             append(
                 "Keep to that role in every reply. Some user messages here were sent by one of your " +
